@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="PedidosApp.API/PedidosApp.API.csproj" />
+  <Project Path="PedidosApp.Worker/PedidosApp.Worker.csproj" />
+</Solution>
